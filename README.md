@@ -1,6 +1,8 @@
 # PewCB.GigaPixelScans
 Microscope scans of the PCBs with tiled viewer to embed into other sites
 
+https://github.com/user-attachments/assets/88b209bd-0a9a-4fee-bfbd-f91dcbd67a95
+
 ## Local viewing
 
 Open a board's `localViewer.html` directly in your browser. No web server or internet connection is required; keep the viewer alongside its matching `_files` tile folder in your local copy of the repository.
